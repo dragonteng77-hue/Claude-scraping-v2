@@ -1,0 +1,3 @@
+# 本機加強版依賴(雲端部署請只用 requirements.txt)
+-r requirements.txt
+# 階段三(本機監聽背景 JSON)才需要:playwright
